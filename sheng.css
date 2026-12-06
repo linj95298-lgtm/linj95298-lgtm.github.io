@@ -1,0 +1,23 @@
+.sheng .detail-head{padding-bottom:2.5rem}
+.sheng .detail-title{margin-bottom:0}
+.sheng-hero{margin:0 auto;padding:0 6%;width:100%;text-align:center}
+.sheng-hero img{display:block;width:auto;height:auto;max-width:100%;max-height:min(68vh,760px);object-fit:contain;margin:0 auto}
+.sheng-hero figcaption{margin-top:.8rem;color:var(--muted);font:400 .85rem/1.5 system-ui,sans-serif}
+.sheng-section{display:grid;grid-template-columns:minmax(180px,1fr) minmax(0,2fr);gap:7%;padding:6rem 6%;border-top:1px solid var(--line)}
+.sheng-hero + .sheng-section{margin-top:6rem}
+.sheng-label span,.sheng-facts dt{display:block;color:var(--green);font:600 .75rem/1.5 system-ui,sans-serif;letter-spacing:.13em;text-transform:uppercase}
+.sheng-label h2{font:400 clamp(2.5rem,4vw,4rem)/1.1 var(--display);letter-spacing:-.04em;margin:.8rem 0}
+.sheng-copy{max-width:66rem}
+.sheng-copy>p{font:400 clamp(1.2rem,1.6vw,1.5rem)/1.65 var(--display);color:var(--ink);max-width:48rem;margin:0 0 2.5rem}
+.sheng-facts{display:grid;grid-template-columns:1fr 1fr;gap:2rem 2.5rem;margin:0}
+.sheng-facts div:last-child{grid-column:1/-1}
+.sheng-facts dd{font:400 .95rem/1.7 system-ui,sans-serif;color:var(--muted);margin:.5rem 0 0}
+.sheng-studies{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;margin:3rem 0}
+.sheng-studies figure{margin:0}
+.sheng-studies img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.sheng-studies figcaption{display:grid;gap:.35rem;margin-top:.8rem;font:400 .88rem/1.55 system-ui,sans-serif;color:var(--muted)}
+.sheng-studies figcaption strong{color:var(--ink);font-weight:600}
+.sheng-copy>.sheng-note{font:400 .9rem/1.6 system-ui,sans-serif;color:var(--muted);margin:3rem 0 1rem}
+@media(max-width:700px){.sheng-hero{padding:0 5%}.sheng-hero img{max-height:68svh}.sheng-hero+.sheng-section{margin-top:4rem}.sheng-section{grid-template-columns:1fr;gap:1.5rem;padding:4rem 5%}.sheng-facts{grid-template-columns:1fr;gap:1.5rem}.sheng-facts div:last-child{grid-column:auto}.sheng-studies{grid-template-columns:1fr;gap:2rem}.sheng-studies img{aspect-ratio:auto;max-height:75svh;object-fit:contain;object-position:left}}
+
+.sheng-views{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;margin:3rem 0 0}.sheng-views figure{margin:0}.sheng-views img{width:100%;height:auto}.sheng-views figcaption{margin-top:.6rem;color:var(--muted);font:400 .85rem/1.5 system-ui,sans-serif}@media(max-width:700px){.sheng-views{grid-template-columns:1fr;gap:1.5rem}}

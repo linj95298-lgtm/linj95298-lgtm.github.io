@@ -1,0 +1,40 @@
+.series-artworks {
+  width: 88%;
+  margin: 0 auto;
+  padding-bottom: 7rem;
+}
+.series-artwork {
+  margin: 0 0 6rem;
+}
+.series-artwork:last-child {
+  margin-bottom: 0;
+}
+.series-artwork img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.series-artwork figcaption {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem 3rem;
+  padding-top: 1.25rem;
+}
+.series-artwork figcaption h2 {
+  margin: 0;
+  font: 400 clamp(1.6rem, 2.2vw, 2.2rem)/1.2 var(--display);
+}
+.series-artwork-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem 1.75rem;
+  color: var(--muted);
+  font-size: 1rem;
+}
+@media (max-width: 700px) {
+  .series-artworks { width: 90%; padding-bottom: 4rem; }
+  .series-artwork { margin-bottom: 4rem; }
+  .series-artwork figcaption { display: block; }
+  .series-artwork-meta { margin-top: .6rem; gap: .25rem 1rem; }
+}
