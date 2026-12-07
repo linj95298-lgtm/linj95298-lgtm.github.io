@@ -205,8 +205,26 @@ window.PORTFOLIO = {
         }
       ],
       "image": "assets/drumming.webp",
-      "gallery": [],
-      "imageLabel": "Installation image"
+      "gallery": [
+        {
+          "src": "assets/drumming-detail-1.webp",
+          "alt": "Laser projection on the relief",
+          "caption": "Laser projection on the relief"
+        },
+        {
+          "src": "assets/drumming-detail-2.webp",
+          "alt": "Relief and projection study",
+          "caption": "Relief and projection study"
+        }
+      ],
+      "imageLabel": "Installation image",
+      "medium": "Carved high-density foam relief, laser projection mapping, custom kinetic light sequencing",
+      "format": "Site-responsive interactive relief installation",
+      "text": [
+        "Ancient Chinese pictorial bricks frequently capture celebratory gong-and-drum ensembles in frozen, shallow relief, preserving rhythmic energy inside silent stone or clay. Rather than treating these artefacts purely as archaeological illustrations, this project investigates how rhythmic vitality and collective performance can be recovered when historical reliefs are re-engaged through contemporary light media.",
+        "The work pairs a hand-carved foam relief with tightly calibrated laser projection mapping. Unlike flat screen projections, laser vectors graze and trace the physical contours, ridges, and recessed planes of the carved surface, creating sharp luminous outlines and micro-shadows that shift as the viewer moves across the space.",
+        "Testing laser alignment on low-relief foam exposed a productive tension between the crisp, disembodied speed of vector light and the matte, porous stillness of sculpted material. While the mapping successfully restores kinetic energy to static figures, translating implied acoustic rhythm into purely visual modulation raises an ongoing question for future research: how non-visual or multi-sensory cues—such as tactile vibration or spatial sound—might deepen embodied engagement with archival forms."
+      ]
     },
     {
       "slug": "symbiosis",

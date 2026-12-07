@@ -123,6 +123,12 @@
     const sections = (p.sections || []).map(s => `<section class="detail-section"><h2>${esc(s.heading)}</h2><p>${esc(s.text)}</p></section>`).join('');
     const gallery = (p.gallery || []).filter(g => g.src).map(g => `<figure>${img(g.src, g.alt || p.title)}${g.caption ? `<figcaption>${esc(g.caption)}</figcaption>` : ''}</figure>`).join('');
     const i = projects.indexOf(p), next = projects[(i + 1) % projects.length];
+    if (p.slug === 'drumming') {
+      const paragraphs = (p.text || []).map(text => `<p>${esc(text)}</p>`).join('');
+      const images = (p.gallery || []).map(image => `<figure>${img(image.src,image.alt)}<figcaption>${esc(image.caption)}</figcaption></figure>`).join('');
+      main.innerHTML = `<article class="detail drumming"><header class="detail-head"><a class="back" href="#work">Back to work</a><div class="eyebrow">${esc(p.year)}</div><h1 class="detail-title">${esc(p.title)}</h1></header><figure class="drumming-hero">${img(p.image,p.title,'',false)}<figcaption>${esc(p.imageLabel)}</figcaption></figure><section class="drumming-body"><dl class="drumming-meta"><div><dt>Medium</dt><dd>${esc(p.medium)}</dd></div><div><dt>Format</dt><dd>${esc(p.format)}</dd></div></dl><div class="drumming-text">${paragraphs}</div><div class="drumming-gallery">${images}</div></section>${next && next !== p ? `<div class="detail-next"><div class="eyebrow">Next project</div><a href="${path(next)}">${esc(next.title)}</a></div>` : ''}</article>`;
+      return;
+    }
     if (p.slug === 'sheng') {
       const studies = [
         ['assets/sheng-form.webp', 'Form', 'Early models explore fungal shapes.'],
