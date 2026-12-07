@@ -166,7 +166,14 @@ window.PORTFOLIO = {
       ],
       "image": "assets/history-in-motion.webp",
       "gallery": [],
-      "imageLabel": "Spatial visualization"
+      "imageLabel": "Spatial visualization",
+      "medium": "Twelve chronologically arranged historical objects, proximity sensors, real-time particle visualization system",
+      "format": "Proximity-driven interactive installation",
+      "text": [
+        "Conventional historical displays arrange artefacts along linear timelines that encourage passive observation and treat memory as fixed. History in Motion questions this static framing by asking how digital mediation can turn historical remnants into active, participatory sites of recall rather than closed monuments.",
+        "Twelve historical objects are sequenced chronologically, paired with proximity sensing and real-time generative particle software. As a viewer approaches a specific object, spatial tracking triggers enlarged, multi-angle digital reconstructions that fracture into drifting particles and reassemble in response to human presence, coupling physical proximity with visual dissolution.",
+        "Observing audience behavior revealed that slow, hesitant movements produced a contemplative sense of excavation, while rapid movement turned the particles into playful visual turbulence. This behavioral contrast highlights a core methodological insight for interactive research: sensor thresholds and particle physics are never neutral tools—they actively choreograph how seriously or playfully an audience encounters historical memory."
+      ]
     },
     {
       "slug": "cellular-world",
@@ -190,8 +197,21 @@ window.PORTFOLIO = {
       "summary": "A suspended work formed through projection and light.",
       "sections": [],
       "image": "assets/cocoon.webp",
-      "gallery": [],
-      "imageLabel": "Installation image"
+      "gallery": [
+        {
+          "src": "assets/cocoon-detail.webp",
+          "alt": "Suspended forms and projected light in Cocoon",
+          "caption": "Installation view"
+        }
+      ],
+      "imageLabel": "Installation image",
+      "medium": "Suspended mixed-media sculptural forms, generative wall projection, ambient spatial lighting",
+      "format": "Spatial light-and-sculpture installation",
+      "text": [
+        "Drawing on biological metamorphosis as both a material structure and a metaphor for transformation, Cocoon examines states of suspension—where containment feels simultaneously protective and restrictive. The inquiry centers on how sculptural mass and immaterial projection can evoke internal gestation without relying on literal narrative.",
+        "Translucent and textured sculptural forms hang in space in front of a projection surface, intercepting light beams before they reach the wall. As projected textures slowly breathe, contract, and fracture across the background, the suspended forms cast layered shadows and catch diffused edges of light, merging physical object and projected image into a single permeable environment.",
+        "Balancing projection brightness against sculptural materiality proved critical: overly bright projections flattened the suspended forms into silhouettes, whereas softer, diffused illumination allowed surface texture and shadow depth to coexist. This sensitivity to translucency, atmospheric light, and organic containment directly informs wider practice-led investigations into living systems, soft materials, and sensory environments."
+      ]
     },
     {
       "slug": "drumming",
