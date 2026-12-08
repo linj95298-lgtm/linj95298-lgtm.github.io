@@ -35,6 +35,21 @@ window.PORTFOLIO = {
       "image": "assets/sheng.webp",
       "gallery": [
         {
+          "src": "assets/sheng-view-1.webp",
+          "alt": "Sheng installation view 1",
+          "caption": "Installation view 1"
+        },
+        {
+          "src": "assets/sheng-view-2.webp",
+          "alt": "Sheng installation view 2",
+          "caption": "Installation view 2"
+        },
+        {
+          "src": "assets/sheng-view-3.webp",
+          "alt": "Sheng installation view 3",
+          "caption": "Installation view 3"
+        },
+        {
           "src": "assets/sheng-interaction.webp",
           "alt": "Sheng: Interaction detail",
           "caption": "Interaction detail"
@@ -60,7 +75,15 @@ window.PORTFOLIO = {
           "caption": "Lighting study"
         }
       ],
-      "imageLabel": "Installation image"
+      "imageLabel": "Installation image",
+      "medium": "Four-component multi-sensory interactive installation, fungi and organic substrates, silicone, resin, soil, misting and acoustic/sensory feedback modules",
+      "format": "Multi-sensory ecological interactive installation",
+      "dimensions": "80 × 240 cm; height variable",
+      "text": [
+        "Everyday visual habits tend to reduce nature to a distant landscape or a static specimen, overlooking the subtle metabolic processes unfolding through humidity, scent, and tactile contact. Sheng addresses this perceptual limitation by asking how an exhibition environment can cultivate an embodied, multisensory proximity to non-human life.",
+        "Composed of four interconnected components, the installation brings fungi and organic soil together with cast silicone and resin, mediated by ultrasonic misting and responsive sensory cues. Subtle shifts in moisture, surface compliance, and environmental feedback create an intimate interface where the viewer’s physical presence modulates the micro-atmosphere of the work.",
+        "Working with living and moisture-dependent organic matter alongside electronic components reveals an ongoing tension between biological fragility and technical stability. Navigating this balance directly anchors broader practice-led doctoral research into living systems, bio-art, and sensory ecology."
+      ]
     },
     {
       "slug": "symbiosis-evolution",
@@ -80,12 +103,29 @@ window.PORTFOLIO = {
       "image": "assets/symbiosis-evolution.webp",
       "gallery": [
         {
+          "src": "assets/symbiosis-space-1.webp",
+          "alt": "Symbiosis Evolution spatial visualization",
+          "caption": "Spatial visualization"
+        },
+        {
+          "src": "assets/symbiosis-space-2.webp",
+          "alt": "Symbiosis Evolution spatial visualization detail",
+          "caption": "Spatial visualization detail"
+        },
+        {
           "src": "assets/symbiosis-study.webp",
           "alt": "Symbiosis Evolution: Digital study",
           "caption": "Digital study"
         }
       ],
-      "imageLabel": "Installation image"
+      "imageLabel": "Installation image",
+      "medium": "Generative visual system, ecological and evolutionary simulation logic, interactive/spatial display",
+      "format": "Mixed-media work",
+      "text": [
+        "Conventional narratives of evolution often privilege individual competition and survival of the fittest, obscuring the pervasive role of mutualism, interspecies entanglement, and cooperative adaptation in ecological systems. This project asks how visual and computational structures can make relational interdependence perceptible as a primary driver of change.",
+        "Through layered, generative visual forms, the work models state transfers and rhythmic synchronization among coupled agents. Rather than acting as isolated units, individual visual entities alter their morphology and trajectory in response to proximity, exchange, and environmental perturbation, turning abstract ecological relationships into a legible spatial choreography.",
+        "Translating complex symbiotic processes into clear visual form requires careful restraint to avoid both overly literal scientific illustration and purely decorative abstraction. This investigation into multi-agent coupling and dynamic equilibrium informs wider inquiry into bio-design and complex ecological modeling."
+      ]
     },
     {
       "slug": "sheng-plankton",
@@ -105,6 +145,11 @@ window.PORTFOLIO = {
       "image": "assets/plankton.webp",
       "gallery": [
         {
+          "src": "assets/plankton-montage.webp",
+          "alt": "Plankton: project image montage",
+          "caption": "Project image montage"
+        },
+        {
           "src": "assets/plankton-2.webp",
           "alt": "Sheng — Plankton: Digital visualization",
           "caption": "Digital visualization"
@@ -115,7 +160,14 @@ window.PORTFOLIO = {
           "caption": "Digital visualization"
         }
       ],
-      "imageLabel": "Architectural visualization"
+      "imageLabel": "Architectural visualization",
+      "medium": "Microscopic biological imagery translation, translucent layered animation, spatial light/digital media",
+      "format": "Micro-ecological visual and media work",
+      "text": [
+        "Although microscopic in scale, planktonic organisms sustain marine food webs and global carbon cycles, remaining largely invisible to everyday human perception. Plankton investigates how radical shifts in scale and optical translucency can reorient viewer attention toward the structural importance of micro-scale ecosystems.",
+        "Drawing on strategies of suspension, drift, and semi-transparent layering, the work evokes the buoyant movement and collective swarming of microorganisms suspended in water currents. Soft edge diffusion and subtle luminance shifts dissolve rigid boundaries, producing a fluid, aqueous visual texture.",
+        "Enlarging microscopic organisms carries the risk of turning ecological fragility into passive visual spectacle. Maintaining perceptual delicacy while prompting awareness of aquatic vulnerability remains a central methodological concern that bridges micro-scale visualization and environmental aesthetics."
+      ]
     },
     {
       "slug": "fungal-network",
@@ -150,8 +202,19 @@ window.PORTFOLIO = {
         }
       ],
       "image": "assets/discovering.webp",
-      "gallery": [],
-      "imageLabel": "Installation image"
+      "gallery": [
+        {
+          "src": "assets/discovering-installation.webp",
+          "alt": "Discovering Through the Eyes installation",
+          "caption": "Installation view"
+        }
+      ],
+      "imageLabel": "Installation image",
+      "text": [
+        "Seeing is routinely conflated with objective knowing, leaving unexamined how focal habits, viewing distance, and visual framing filter what becomes noticeable. This work interrogates the mechanics of looking, exploring how deliberate shifts in perspective alter the viewer’s relationship to an observed subject.",
+        "Through progressive focal framing, layered disclosure, and responsive visual transitions, the piece slows down habitual scanning and invites sustained, close looking. As viewing angles or interactive states shift, previously overlooked details emerge, folding the viewer’s own act of observation into the structure of the work.",
+        "Encouraging audiences to decelerate their gaze and reflect on their own perceptual habits requires resisting high-stimulation visual effects. This inquiry into attentional pacing provides a critical foundation for designing human-computer interfaces that foster contemplative rather than distracted engagement."
+      ]
     },
     {
       "slug": "history-in-motion",
@@ -188,7 +251,11 @@ window.PORTFOLIO = {
       ],
       "image": "assets/cellular-world.webp",
       "gallery": [],
-      "imageLabel": "Layout visualization"
+      "imageLabel": "Layout visualization",
+      "text": [
+        "The cell functions simultaneously as an autonomous unit of life and as a semi-permeable threshold negotiating continuous exchange with its surroundings. Cellular World uses cellular architecture to examine how living systems preserve structural integrity while remaining open to transformation.",
+        "Utilizing membrane-like contours, branching proliferation, and soft luminous transitions, the work stages cycles of aggregation, deformation, and reorganization. Fluid visual pacing replaces rigid geometric segmentation, emphasizing organic continuity and the cascading effects of local perturbation on overall form."
+      ]
     },
     {
       "slug": "cocoon",
