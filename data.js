@@ -50,16 +50,6 @@ window.PORTFOLIO = {
           "caption": "Installation view 3"
         },
         {
-          "src": "assets/sheng-interaction.webp",
-          "alt": "Sheng: Interaction detail",
-          "caption": "Interaction detail"
-        },
-        {
-          "src": "assets/sheng-interaction-2.webp",
-          "alt": "Sheng: Interaction detail",
-          "caption": "Interaction detail"
-        },
-        {
           "src": "assets/sheng-form.webp",
           "alt": "Sheng: Form study",
           "caption": "Form study"
@@ -83,6 +73,66 @@ window.PORTFOLIO = {
         "Everyday visual habits tend to reduce nature to a distant landscape or a static specimen, overlooking the subtle metabolic processes unfolding through humidity, scent, and tactile contact. Sheng addresses this perceptual limitation by asking how an exhibition environment can cultivate an embodied, multisensory proximity to non-human life.",
         "Composed of four interconnected components, the installation brings fungi and organic soil together with cast silicone and resin, mediated by ultrasonic misting and responsive sensory cues. Subtle shifts in moisture, surface compliance, and environmental feedback create an intimate interface where the viewer’s physical presence modulates the micro-atmosphere of the work.",
         "Working with living and moisture-dependent organic matter alongside electronic components reveals an ongoing tension between biological fragility and technical stability. Navigating this balance directly anchors broader practice-led doctoral research into living systems, bio-art, and sensory ecology."
+      ]
+    },
+    {
+      "slug": "symbiosis",
+      "title": "Painting",
+      "year": "2026",
+      "summary": "Selected paintings exploring ecology, life and transformation.",
+      "sections": [],
+      "image": "assets/symbiosis-2.webp",
+      "gallery": [
+        {
+          "src": "assets/symbiosis-2.webp",
+          "alt": "Symbiosis I/II: Mixed-media painting",
+          "caption": "Mixed-media painting"
+        }
+      ],
+      "imageLabel": "Mixed-media painting",
+      "artworks": [
+        {
+          "src": "assets/symbiosis-2.webp",
+          "title": "Symbiosis I",
+          "year": "2026",
+          "medium": "Mixed media",
+          "dimensions": "160 × 65 cm"
+        },
+        {
+          "src": "assets/symbiosis-1.webp",
+          "title": "Symbiosis II",
+          "year": "2025",
+          "medium": "Mixed media",
+          "dimensions": "160 × 65 cm"
+        },
+        {
+          "src": "assets/symbiosis-3.webp",
+          "title": "Symbiosis III",
+          "year": "2024",
+          "medium": "Mixed media",
+          "dimensions": "160 × 65 cm"
+        },
+        {
+          "src": "assets/tree-of-life.webp",
+          "title": "Tree of Life",
+          "year": "2023",
+          "medium": "Mixed media",
+          "dimensions": "60 × 100 cm"
+        },
+        {
+          "src": "assets/to-the-end-of-the-world.webp",
+          "title": "To the End of the World",
+          "year": "2021",
+          "medium": "Watercolor on paper",
+          "dimensions": "100 × 40 cm"
+        },
+        {
+          "src": "assets/heart-of-the-ocean.webp",
+          "title": "Heart of the Ocean",
+          "year": "2020",
+          "medium": "Watercolor on paper",
+          "dimensions": "100 × 80 cm"
+        }
       ]
     },
     {
@@ -111,11 +161,6 @@ window.PORTFOLIO = {
           "src": "assets/symbiosis-space-2.webp",
           "alt": "Symbiosis Evolution spatial visualization detail",
           "caption": "Spatial visualization detail"
-        },
-        {
-          "src": "assets/symbiosis-study.webp",
-          "alt": "Symbiosis Evolution: Digital study",
-          "caption": "Digital study"
         }
       ],
       "imageLabel": "Installation image",
@@ -148,16 +193,6 @@ window.PORTFOLIO = {
           "src": "assets/plankton-montage.webp",
           "alt": "Plankton: project image montage",
           "caption": "Project image montage"
-        },
-        {
-          "src": "assets/plankton-2.webp",
-          "alt": "Sheng — Plankton: Digital visualization",
-          "caption": "Digital visualization"
-        },
-        {
-          "src": "assets/plankton-3.webp",
-          "alt": "Sheng — Plankton: Digital visualization",
-          "caption": "Digital visualization"
         }
       ],
       "imageLabel": "Architectural visualization",
@@ -182,12 +217,17 @@ window.PORTFOLIO = {
       "image": "assets/fungal-network.webp",
       "gallery": [
         {
+          "src": "assets/fungal-network-settings.webp",
+          "alt": "Fungal Network game settings screen",
+          "caption": "Settings screen"
+        },
+        {
           "src": "assets/fungal-network-map.webp",
-          "alt": "Fungal Network: Game prototype image",
-          "caption": "Game prototype image"
+          "alt": "Fungal Network game map selection screen",
+          "caption": "Map selection screen"
         }
       ],
-      "imageLabel": "Game prototype image",
+      "imageLabel": "Home screen",
       "year": "2025"
     },
     {
@@ -311,45 +351,6 @@ window.PORTFOLIO = {
         "Ancient Chinese pictorial bricks frequently capture celebratory gong-and-drum ensembles in frozen, shallow relief, preserving rhythmic energy inside silent stone or clay. Rather than treating these artefacts purely as archaeological illustrations, this project investigates how rhythmic vitality and collective performance can be recovered when historical reliefs are re-engaged through contemporary light media.",
         "The work pairs a hand-carved foam relief with tightly calibrated laser projection mapping. Unlike flat screen projections, laser vectors graze and trace the physical contours, ridges, and recessed planes of the carved surface, creating sharp luminous outlines and micro-shadows that shift as the viewer moves across the space.",
         "Testing laser alignment on low-relief foam exposed a productive tension between the crisp, disembodied speed of vector light and the matte, porous stillness of sculpted material. While the mapping successfully restores kinetic energy to static figures, translating implied acoustic rhythm into purely visual modulation raises an ongoing question for future research: how non-visual or multi-sensory cues—such as tactile vibration or spatial sound—might deepen embodied engagement with archival forms."
-      ]
-    },
-    {
-      "slug": "symbiosis",
-      "title": "Symbiosis I/II/III",
-      "year": "2021",
-      "summary": "Mixed-media paintings exploring symbiosis.",
-      "sections": [],
-      "image": "assets/symbiosis-1.webp",
-      "gallery": [
-        {
-          "src": "assets/symbiosis-2.webp",
-          "alt": "Symbiosis I/II: Mixed-media painting",
-          "caption": "Mixed-media painting"
-        }
-      ],
-      "imageLabel": "Mixed-media painting",
-      "artworks": [
-        {
-          "src": "assets/symbiosis-1.webp",
-          "title": "Symbiosis I",
-          "year": "2021",
-          "medium": "Mixed media",
-          "dimensions": "160 × 65 cm"
-        },
-        {
-          "src": "assets/symbiosis-2.webp",
-          "title": "Symbiosis II",
-          "year": "2021",
-          "medium": "Mixed media",
-          "dimensions": "160 × 65 cm"
-        },
-        {
-          "src": "assets/symbiosis-3.webp",
-          "title": "Symbiosis III",
-          "year": "2021",
-          "medium": "Mixed media",
-          "dimensions": "160 × 65 cm"
-        }
       ]
     }
   ]
