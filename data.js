@@ -113,7 +113,7 @@ window.PORTFOLIO = {
           "dimensions": "160 × 65 cm"
         },
         {
-          "src": "assets/tree-of-life.webp",
+          "src": "assets/tree-of-life-screen.webp",
           "title": "Tree of Life",
           "year": "2023",
           "medium": "Mixed media",
