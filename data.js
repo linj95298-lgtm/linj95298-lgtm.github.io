@@ -214,7 +214,7 @@ window.PORTFOLIO = {
           "text": "Interface screens, character studies and environments explore ways to interact with a virtual fungal network."
         }
       ],
-      "image": "assets/fungal-network.webp",
+      "image": "assets/fungal-network-cover.jpg",
       "gallery": [
         {
           "src": "assets/fungal-network-settings.webp",
