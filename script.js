@@ -123,6 +123,12 @@
     const sections = (p.sections || []).map(s => `<section class="detail-section"><h2>${esc(s.heading)}</h2><p>${esc(s.text)}</p></section>`).join('');
     const gallery = (p.gallery || []).filter(g => g.src).map(g => `<figure>${img(g.src, g.alt || p.title)}${g.caption ? `<figcaption>${esc(g.caption)}</figcaption>` : ''}</figure>`).join('');
     const i = projects.indexOf(p), next = projects[(i + 1) % projects.length];
+    if (p.slug === 'living-archives') {
+      const text = p.content.map(section => `${section.heading ? `<h2>${esc(section.heading)}</h2>` : ''}${section.species ? `<p class="living-species"><em>${esc(section.species)}</em></p>` : ''}${section.paragraphs.map(paragraph => `<p>${esc(paragraph)}</p>`).join('')}`).join('');
+      const images = p.gallery.map(image => `<figure${image.wide ? ' class="wide"' : ''}>${img(image.src, image.alt)}<figcaption>${esc(image.caption)}</figcaption></figure>`).join('');
+      main.innerHTML = `<article class="detail drumming"><header class="detail-head"><a class="back" href="#work">Back to work</a><div class="eyebrow">${esc(p.year)}</div><h1 class="detail-title">${esc(p.title)}</h1><p class="detail-intro"><em>${esc(p.summary)}</em></p></header><figure class="drumming-hero">${img(p.image,p.title,'',false)}<figcaption>${esc(p.imageLabel)}</figcaption></figure><section class="drumming-body"><div class="drumming-text living-text">${text}</div><div class="drumming-gallery living-gallery">${images}</div></section>${next && next !== p ? `<div class="detail-next"><div class="eyebrow">Next project</div><a href="${path(next)}">${esc(next.title)}</a></div>` : ''}</article>`;
+      return;
+    }
     if (Array.isArray(p.text) && p.text.length) {
       const paragraphs = p.text.map(text => `<p>${esc(text)}</p>`).join('');
       const images = (p.gallery || []).map(image => `<figure${image.src.includes('plankton-montage') ? ' class="wide"' : p.slug === 'sheng' && ['assets/sheng-form.webp','assets/sheng-material.webp','assets/sheng-light.webp'].includes(image.src) ? ' class="study"' : p.slug === 'sheng' && /^assets\/sheng-view-[123]\.webp$/.test(image.src) ? ' class="installation"' : ''}>${img(image.src,image.alt)}<figcaption>${esc(image.caption || '')}</figcaption></figure>`).join('');

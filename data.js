@@ -76,6 +76,65 @@ window.PORTFOLIO = {
       ]
     },
     {
+      "slug": "living-archives",
+      "title": "Living Archives",
+      "year": "2026",
+      "summary": "Reimagining Yunnan’s Biodiversity through Data and Interactive Art",
+      "image": "assets/living-archives-cover.webp",
+      "imageLabel": "Proposed interactive environment",
+      "content": [
+        {
+          "paragraphs": [
+            "Living Archives is an ongoing art and research project exploring how biological knowledge and environmental data can be translated into interactive digital experiences.",
+            "Taking the biodiversity of Yunnan, China, as its starting point, the project brings together species observation, ecological data, digital modelling and generative art to create a dynamic archive of living organisms.",
+            "Rather than presenting species as static images or isolated specimens, the project focuses on their behaviours, life processes and relationships with the surrounding environment. Through visual, auditory and embodied interactions, it aims to make ecological knowledge more accessible to the public, particularly children, while maintaining a connection to its scientific foundations."
+          ]
+        },
+        {
+          "heading": "From Nature to Data, from Data to Experience",
+          "paragraphs": [
+            "The project begins with the observation of species morphology, biological behaviour and environmental conditions. Scientific records and environmental measurements inform the development of digital models, generative visuals and interactive systems.",
+            "Selected ecological variables are mapped onto visual and interactive parameters, such as movement, particle distribution and spatial density. These transformations allow visitors to explore environmental relationships through direct interaction rather than passive observation.",
+            "Throughout this process, I am interested in how artistic interpretation can reveal ecological relationships without obscuring their scientific origins."
+          ]
+        },
+        {
+          "heading": "Species Archives: Collective Flight",
+          "species": "Stichophthalma howqua",
+          "paragraphs": [
+            "In the Butterfly Valley of Jinping, Yunnan, the seasonal mass emergence of butterflies creates a remarkable ecological phenomenon.",
+            "Drawing on this event, the module explores collective movement and the relationship between insect life and environmental conditions. Humidity and light measurements are used as inputs for experiments in digital butterfly density, movement and atmosphere.",
+            "The proposed installation responds to sounds produced by visitors, transforming their presence into changes within the digital butterfly environment.",
+            "Rather than reproducing the natural phenomenon exactly, the work offers an artistic interpretation of collective life and ecological interdependence."
+          ]
+        }
+      ],
+      "gallery": [
+        {
+          "src": "assets/living-archives-butterfly.webp",
+          "alt": "A yellow butterfly resting on a leaf",
+          "caption": "Butterfly observation"
+        },
+        {
+          "src": "assets/living-archives-flight.webp",
+          "alt": "Butterflies gathering and flying in a forest",
+          "caption": "Collective flight"
+        },
+        {
+          "src": "assets/living-archives-model.webp",
+          "alt": "Digital model of butterflies flying through a forest",
+          "caption": "Digital flight study",
+          "wide": true
+        },
+        {
+          "src": "assets/living-archives-interaction.webp",
+          "alt": "Visitors in an immersive butterfly environment",
+          "caption": "Proposed interactive environment",
+          "wide": true
+        }
+      ]
+    },
+    {
       "slug": "symbiosis",
       "title": "Painting",
       "year": "2026",
