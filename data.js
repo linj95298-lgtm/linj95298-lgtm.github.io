@@ -81,7 +81,7 @@ window.PORTFOLIO = {
       "year": "2026",
       "summary": "Reimagining Yunnan’s Biodiversity through Data and Interactive Art",
       "image": "assets/living-archives-cover.webp",
-      "imageLabel": "Proposed interactive environment",
+      "imageLabel": "Exhibition view",
       "content": [
         {
           "paragraphs": [
@@ -129,7 +129,7 @@ window.PORTFOLIO = {
         {
           "src": "assets/living-archives-interaction.webp",
           "alt": "Visitors in an immersive butterfly environment",
-          "caption": "Proposed interactive environment",
+          "caption": "Exhibition view",
           "wide": true
         }
       ]
